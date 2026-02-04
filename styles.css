@@ -37,6 +37,9 @@ main {
 	padding: 8px;
 	min-width: 300px;
 	min-height: 400px;
+	display: flex;
+	flex-direction: column;
+	gap: 10px;
 }
 .filtres h3 {
 	text-align: center;
@@ -64,5 +67,10 @@ main {
 	margin-bottom: 4px;
 }
 .fiches article h2 {
+	text-align: center;
+}
+
+.range-number {
+	margin: 0px;
 	text-align: center;
 }
